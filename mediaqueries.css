@@ -1,0 +1,116 @@
+@media screen and (max-width: 1024px) {
+    
+ 
+    section {
+        /* Reduce padding on the sides for smaller screens */
+        padding: 4rem 2rem; 
+    }
+
+    #navbar {
+        padding: 1rem 2rem; /* Reduce padding */
+    }
+
+    .nav-links {
+        gap: 1.5rem; /* Bring links closer together */
+    }
+
+    .about-container {
+        /* Stack the image and text on top of each other */
+        flex-direction: column;
+        gap: 2rem;
+        text-align: center; /* Center the text now that it's stacked */
+    }
+
+    .about-image {
+        max-width: 400px; /* Give the image a max width */
+        margin: 0 auto; /* Center the image container */
+    }
+
+    .project-grid {
+        /* Go from 2 columns (in style.css) to 1 column */
+        grid-template-columns: 1fr;
+        gap: 2rem; /* Add a bit more gap between stacked projects */
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    /* --- Navigation (Hamburger Menu) --- */
+    .nav-logo {
+        font-size: 1.25rem; /* Make logo slightly smaller */
+    }
+
+    .nav-links {
+        /* This is the mobile menu. It's positioned off-screen
+          and will slide in when the hamburger icon is clicked.
+          (The click part is handled by JavaScript)
+        */
+        position: fixed; /* Fixed position relative to the viewport */
+        top: 0;
+        right: -100%; /* Start fully off-screen to the right */
+        width: 70%;   /* Take up 70% of the screen width */
+        height: 100vh; /* Full viewport height */
+        background-color: #333; /* Dark background */
+        flex-direction: column; /* Stack links vertically */
+        justify-content: center; /* Center them in the menu */
+        align-items: center;
+        gap: 2rem;
+        transition: right 0.3s ease-in-out; /* Smooth slide-in animation */
+    }
+
+ 
+    .nav-links.active {
+        right: 0; /* Slide the menu in */
+    }
+
+    .nav-links li a {
+        font-size: 1.25rem; /* Make links bigger for tapping */
+        color: white; /* Make them visible on the dark background */
+    }
+
+    .hamburger-menu {
+        display: block; /* Show the hamburger icon */
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    #hero {
+        padding-top: 8rem; /* Add more padding at the top */
+        text-align: center; /* Center-align all text */
+    }
+
+    #hero h1 {
+        font-size: 2.5rem; /* Make main heading smaller */
+    }
+
+    .hero-subtitle {
+        font-size: 1rem; /* Make subtitle smaller */
+    }
+
+    .hero-links {
+        flex-direction: column; /* Stack the buttons */
+        gap: 1rem;
+        width: 100%;
+    }
+
+    .btn {
+        width: 80%; /* Make buttons take up more width */
+        margin: 0 auto; /* Center them */
+    }
+
+
+    .tabs {
+        flex-direction: column; /* Stack the tab buttons */
+    }
+
+    .tab-link {
+        width: 100%; /* Make each button full-width */
+    }
+
+        footer {
+        flex-direction: column; /* Stack footer text */
+        gap: 1rem;
+        text-align: center;
+    }
+}

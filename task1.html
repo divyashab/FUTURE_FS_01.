@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="Welcome to Divyasha Biswal's personal portfolio. A B.Tech student showcasing projects, skills, and achievements.">
+    <meta name="keywords" content="Divyasha Biswal, Portfolio, Web Developer, Student, B.Tech">
+    
+    <title>Divyasha Biswal - Personal Portfolio</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+    
+    <script src="https://kit.fontawesome.com/[YOUR_KIT_CODE].js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+    <header>
+        <nav id="navbar">
+            <div class="nav-logo">Divyasha Biswal</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="hero">
+            <h1>Hi, I'm Divyasha Biswal</h1>
+            <p class="hero-subtitle">A B.Tech 2nd Year Student & Aspiring Developer based in Bangalore</p>
+            <div class="hero-links">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/divyasha-biswal-8b254433a/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/divyashab" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="profile.jpeg" alt="Divyasha Biswal">
+                </div>
+                <div class="about-text">
+                    <p>
+                        Hello! I'm a passionate B.Tech student currently in my second year, specializing
+                        in Full stack and Cybersecurity basics. I'm focused on building my skills
+                        in creating dynamic and user-friendly web applications, my main motive is helping animals.
+                    </p>
+                    <h3>My Skills</h3>
+                    <ul class="skills-list">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React.js</li> <li>Node.js</li>   <li>Python </li>     <li>C++</li>   <li>Git & GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                
+                <div class="project-card">
+                    <img src="project.png" alt="Project 1 Screenshot">
+                    <h3>Project Title 1</h3>
+                    <p>I created a simple yet functional Counter Application using HTML, CSS, and JavaScript as part of my web development practice.
+ This project helped me understand how to:
+Manipulate the DOM using JavaScript
+Handle button events for incrementing and saving values
+Use basic styling and layout techniques with CSS
+ It may be a small project, but it’s a solid step toward becoming a confident front-end developer! 🌱</p>
+                                       
+                </div>
+
+                              </div>
+                
+                </div>
+        </section>
+
+        <section id="resume">
+            <h2>My Resume</h2>
+            <p>
+                Here's a summary of my journey. You can also 
+                <a href="Profile.pdf" target="_blank">download the full PDF version</a>.
+            </p>
+            
+            <div class="tabs">
+                <button class="tab-link active" data-tab="experience">Experience</button>
+                <button class="tab-link" data-tab="education">Education</button>
+                <button class="tab-link" data-tab="achievements">Achievements</button>
+            </div>
+
+            <div id="experience" class="tab-content active">
+                <h4>Member of DEBSOC @ DSU</h4>
+                <p class="resume-date">October 2025 - 2028</p>
+                <ul>
+                    <li>Won Shades Of Argument 2.0...</li>
+                    <li>Learnt a lot of communication skills and willing to grow and gain more knowledge further...</li>
+                </ul>
+                </div>
+            
+            <div id="education" class="tab-content">
+                <h4>B.Tech in Computer Science @ Dayananda Sagar University</h4>
+                <p class="resume-date">2024 - 2028</p>
+                <ul>
+                    <li>Studied in Sri Chaitnya Pu college 2022-24</li>
+                    <li>Current CGPA/Percentage: 7.04</li>
+                </ul>
+            </div>
+
+            <div id="achievements" class="tab-content">
+                <h4>Matlab Ornamp Basics</h4>
+              
+                <ul>
+                    <li>an introductory course covering MATLAB programming, data visualization, and algorithm development. Gained hands-on experience in scripting, data analysis, and mathematical computation....</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>I'm open to new opportunities and collaborations. Send me a message!</p>
+            
+            <form id="contact-form" action="[YOUR_FORM_HANDLER_URL]" method="POST">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Divyasha Biswal. All rights reserved.</p>
+        <p><a href="#navbar">Back to Top &uarr;</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
